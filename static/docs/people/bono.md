@@ -26,4 +26,4 @@ Paul David Hewson (born 10 May 1960), known by the nickname Bono, is an Irish si
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

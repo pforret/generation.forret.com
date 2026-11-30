@@ -11,4 +11,4 @@ description: "Memorable, attributed quotes about the Baby Boomers (born 1946–1
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

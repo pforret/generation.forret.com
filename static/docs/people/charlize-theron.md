@@ -26,4 +26,4 @@ Charlize Theron (born 7 August 1975) is a South African and American actress and
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

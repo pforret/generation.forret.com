@@ -51,4 +51,4 @@ The Generation Z (born 1997–2012) came before the Generation Alpha.
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

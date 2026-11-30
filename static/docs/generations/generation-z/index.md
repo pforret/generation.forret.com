@@ -55,4 +55,4 @@ The Generation Y (born 1981–1996) came before the Generation Z.
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

@@ -26,4 +26,4 @@ Sir Michael Philip Jagger (born 26 July 1943) is an English musician, songwriter
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

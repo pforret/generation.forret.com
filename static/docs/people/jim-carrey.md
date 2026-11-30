@@ -26,4 +26,4 @@ James Eugene Carrey (born January 17, 1962) is a Canadian and American actor, co
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

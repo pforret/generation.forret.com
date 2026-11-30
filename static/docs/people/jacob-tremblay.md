@@ -26,4 +26,4 @@ Jacob Tremblay (born October 5, 2006) is a Canadian actor. He became known for h
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

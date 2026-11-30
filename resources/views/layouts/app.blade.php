@@ -12,6 +12,9 @@
 
         <!-- Scripts -->
         @vite(['resources/css/app.css', 'resources/js/app.js'])
+        @production
+        <script defer data-site="tsomjmk2467kygq3" src="https://analytics.forret.com/s.js"></script>
+        @endproduction
     </head>
     <body class="font-sans antialiased">
         <div class="min-h-screen bg-gray-100">

@@ -26,4 +26,4 @@ John Fitzgerald Kennedy (May 29, 1917 – November 22, 1963), also known as JFK,
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

@@ -26,4 +26,4 @@ Greta Tintin Eleonora Ernman Thunberg (born 3 January 2003) is a Swedish activis
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

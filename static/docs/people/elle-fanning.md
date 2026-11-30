@@ -26,4 +26,4 @@ Mary Elle Fanning (born April 9, 1998) is an American actress. Her accolades inc
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

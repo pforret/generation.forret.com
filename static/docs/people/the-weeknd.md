@@ -26,4 +26,4 @@ Abel Tesfaye (born Abel Makkonen Tesfaye; February 16, 1990), known professional
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

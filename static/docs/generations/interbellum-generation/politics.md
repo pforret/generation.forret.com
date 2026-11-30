@@ -12,4 +12,4 @@ Notable Politicians born between 1901 and 1913.
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

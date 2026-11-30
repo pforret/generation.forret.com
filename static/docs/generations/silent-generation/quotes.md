@@ -11,4 +11,4 @@ description: "Memorable, attributed quotes about the Silent Generation (born 192
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

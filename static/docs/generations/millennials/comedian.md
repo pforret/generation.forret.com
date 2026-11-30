@@ -12,4 +12,4 @@ Notable Comedians born between 1981 and 1996.
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_

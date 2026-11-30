@@ -227,4 +227,4 @@ Every notable individual on record, anchored to a generation by birth year.
 
 ----
 
-_Last updated: 2026-09-24_
+_Last updated: 2026-11-30_
